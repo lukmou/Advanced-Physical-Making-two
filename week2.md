@@ -2,13 +2,17 @@
 
 ### Labs
 
-Summarize what you accomplished in the lab exercise this week. Include images
+We present and play the game that we made "Line-Up"
 
 ---
 
 ### Reading & Reflections
+**Game AS Art: Aesthetic of Play by Celia Pearce**
 
-fill in with your thoughts
+As a non-gamer, it is an interesting introduction to a different way to look at games and what would be consider as "game"
+Pearce did categorize the characteristics of game 
+"sweet spot" between constrain and freedom
+
 
 ---
 
