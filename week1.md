@@ -32,6 +32,7 @@ Here is our process through sketch
 <video src ="https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/db586c70-a771-4651-912e-918848b4e8b9" height = 500>
 
 
+
 ## Board Structure
 
 We agreed on the triangular shape of the board. We decided to do laser cut the cardboard. I did a prototype on 3D print as show: for a potential for the game to be constructed into 3D shape!
