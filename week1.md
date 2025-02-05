@@ -33,6 +33,8 @@ Here is our process through sketch
 
 
 
+
+
 ## Board Structure
 
 We agreed on the triangular shape of the board. We decided to do laser cut the cardboard. I did a prototype on 3D print as show: for a potential for the game to be constructed into 3D shape!
