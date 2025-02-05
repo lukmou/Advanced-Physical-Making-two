@@ -4,6 +4,10 @@
 
 We present and play the game that we made "Line-Up"
 
+
+### Mini Brief
+We got introduced to mini brief and for us to pair in group. I teamed up with Carola and Cecilia
+
 ---
 
 ### Reading & Reflections
@@ -17,8 +21,7 @@ Pearce did categorize the characteristics of game
 ---
 
 ### Peer Support
-
-fill in with your own summary of what you discussed
+The game presentation went well. People get the idea pretty fast
 
 ---
 
