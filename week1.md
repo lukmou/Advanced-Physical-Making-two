@@ -26,6 +26,12 @@ We were start thinking of line that construct a shape. Then start mapping out th
 <img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/bfc5f423-47c4-47d6-b043-b25029be7937" width = 500>
 
 
+
+Here is our process through sketch
+
+<video src ="https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/db586c70-a771-4651-912e-918848b4e8b9" height = 500>
+
+
 ## These are the ideas it gave me about games
 
 
