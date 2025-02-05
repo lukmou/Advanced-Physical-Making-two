@@ -7,7 +7,8 @@ This week we made a paper prototype of a game.
 It is kind of exciting to be in a group project with my classmates whom some were my friends I made from last term :) 
 Evander, Munirah, and Nemo. We met up in a coffee shop on a Sunday to discussed our ideas on the project.
 
-The idea starts from the given brief of "line"
+The idea starts from the given brief of "line" that consists of 4 separate parts. 
+This image is the finish look for our game on the presentation day [week 2]
 
 <img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/703a601a-9569-4c2d-9603-ea877ee7288b" width = 500>
 
@@ -19,7 +20,11 @@ Thus is a rule sheet intended to simplify the rules for the player.
 
 
 
-## These are the things it made me think about games in general:
+## Process:
+We were start thinking of line that construct a shape. Then start mapping out that it can formed triangle, just a line itself.
+
+<img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/bfc5f423-47c4-47d6-b043-b25029be7937" width = 500>
+
 
 ## These are the ideas it gave me about games
 
