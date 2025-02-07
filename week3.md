@@ -5,6 +5,7 @@
 **Oxford Light Night | Radcliff Observatory**
 
 We got introduced to mini brief and for us to pair in group. I teamed up with Carola and Cecilia. We are told to not to spend moere than 2 hrs working on this. In which, works out quite okay. We have to work a lot around the budget constrain. 
+
 <img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/files/107/Minibrief.pdf" width = 500>
 <img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/9f98f81d-a47f-499e-ac3a-a7df13966619" width = 500>
 <img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/51e6c907-97b3-43a4-86ed-e022e457779f" width = 500>
