@@ -18,7 +18,7 @@ We got introduced to mini brief and for us to pair in group. I teamed up with Ca
 We were asked to sketched our controller for the Sprint project. 
 I could not really think of the shape just yet. However, the reading last week gave me a bit of idea on the perception and role of the controller. Such that it gives the game the first impression to the player. 
 
-Hence, I noted down some few ideas on my game idea; Yarnivore
+Hence, I noted down some few ideas on my game idea; **Yarnivore** or..should it be **a confession of a yarn hoarder**?
 
 100% drawn from my personal experience on knitting journey. As I knit religiously, I have 3 big boxes of yarn and faced the dilemma between running out of yarn and buying a new yarn just because they're so nice. This game element will be represented by a yarn in my stash rushing to get onto the needle.
 
