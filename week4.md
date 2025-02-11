@@ -2,8 +2,7 @@
 
 ### Labs
 
-Summarize what you accomplished in the lab exercise this week. Include images
-
+//connect arduino to unity
 ---
 
 ### Reading & Reflections
@@ -13,6 +12,10 @@ fill in with your thoughts
 ---
 
 ### Project Development
+
+I just realised that I do not have to necessarily make a game. So I think it fits perfectly with my idea on my Yarnivore experience of just walking through the stash and feeling overwhelm by all the amazing choices of my taste yet exciting. 
+
+<img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/58b6b006-97b2-469b-aad2-f1ffab36ca4e" width = 500>
 
 
 
