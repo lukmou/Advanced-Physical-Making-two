@@ -15,7 +15,10 @@ fill in with your thoughts
 
 I just realised that I do not have to necessarily make a game. So I think it fits perfectly with my idea on my Yarnivore experience of just walking through the stash and feeling overwhelm by all the amazing choices of my taste yet exciting. 
 
+Also, speaking with Lieven on which input should I use for my microcontroller
+
 <img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/58b6b006-97b2-469b-aad2-f1ffab36ca4e" width = 500>
+<img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/e5c6c4cc-a963-421e-ae1f-b3c8d6178e0c" width = 500>
 
 
 
