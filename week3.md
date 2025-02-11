@@ -32,7 +32,7 @@ I try to define how the yarn movement will be first before deciding on the contr
 
 ### Reading & Reflections
 
-fill in with your thoughts
+Macklin, Colleen and Sharp, John . Games, Design, and Play.
 
 ---
 
