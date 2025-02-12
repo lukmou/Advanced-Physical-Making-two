@@ -6,8 +6,8 @@
 ---
 
 ### Reading & Reflections
-
-fill in with your thoughts
+[Music Object, Substance, Organism (GDC 14)](https://vimeo.com/90271157)
+- This video explaination is very trippy and some sentences even sounds like a joke. Not in a bad way but its just that I'm not sure which part to take seriously. Well, I like the Mickey Mousing terminology on play first then sounds follow. The idea of that everything is a touch as well...even seeing 
 
 ---
 
