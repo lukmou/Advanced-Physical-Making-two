@@ -40,10 +40,9 @@ Harvesting cardboard from my work, my cardboard has a pleasant Tfl experience.
 
 
 My cardboard prototype in which I'm very happy about- the center fits the sensor
-<img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/0a45457b-770a-4b66-b797-f5593d989c66" height =400>
 
-
-<img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/090e6c8b-c02d-47b2-a7ae-35eaf64d9d1c" height =400>
+<img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/0a45457b-770a-4b66-b797-f5593d989c66" height =350>
+<img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/090e6c8b-c02d-47b2-a7ae-35eaf64d9d1c" height =350>
 
 
 
