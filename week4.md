@@ -9,6 +9,9 @@
 [Music Object, Substance, Organism (GDC 14)](https://vimeo.com/90271157)
 - This video explaination is very trippy and some sentences even sounds like a joke. Not in a bad way but its just that I'm not sure which part to take seriously. Well, I like the Mickey Mousing terminology on play first then sounds follow. The idea of that everything is a touch as well...even seeing 
 
+[Designing Videogames For a More Mindful World | Robin Arnott | TEDxLinz](https://www.youtube.com/watch?v=kfd8HtQq67g)
+- Just magical, love love love. His story on developing his path towards video game and VR is just so good. His spiritul experience from the Ohmmm that led to a new additional approach to his practice is just beautiful. I do appreciate him a lot and it is very inspiring as I do share the same conceptual approach to my design of wanting to create and communicate a certain experiences/emotions/ into design. Plus, the ultimate goal is hoping that that piece of work will create a good impact onto the audience.
+
 ---
 
 ### Project Development
