@@ -38,4 +38,17 @@
 ## Reading
 Skateboarding; Chapter 10 - Skate and Destroy
 
-The paper talks about skateboarding culture and its location, that inititally only exist in the urban area and that The City is the Hardware [as a ramp].Further on, the paper mentioned on some public location that has been utilised by skater such as university and national theatre. I find the way the paper talked about space interesting and easier to comprehend. The rest, I find that it romanticise skateboarding a lot
+The paper talks about skateboarding culture and its location, that inititally only exist in the urban area and that The City is the Hardware [as a ramp].Further on, the paper mentioned on some public location that has been utilised by skater such as university and national theatre. I find the way the paper talked about space interesting and easier to comprehend. The rest, I find that it romanticise skateboarding a lot.
+
+
+Interactive Art and Embodiment: Flesh Space
+
+This is by far my favorite paper on space. As I have read few pieces on how practitioners see spaces, its still gives me a new perspective on how we perceive space and how it can be adapt into a conceptual part of my design work.
+
+"Body not “in” the space “of” the relation. Bodies and space are made of their relation." 
+
+"Manning speaks on how dancer creates new spacetimes in how they move with the world. That space where we dance, that space of the body."
+
+"Rokeby’s blind wall- great example of virtually feeling a ground."
+
+I so agree to these, not sure whether this is relevant but it makes me think of when I rearrange my flat according to how I would love the space's function to be at the time eg, work-from-home, space maximisation, or minimal. And how I behave around that space and the mental state that my own space makes me feel. 
