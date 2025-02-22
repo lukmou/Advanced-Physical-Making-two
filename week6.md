@@ -1,8 +1,18 @@
 # Week 6
 
-### Labs
+### Labs - Intro to TouchDesigner
 
-Summarize what you accomplished in the lab exercise this week. Include images
+As suggested, James's tutorial is a gem.
+
+
+https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/c441139e-9a26-44db-82b0-065fb75ccfb8
+
+
+
+https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/35c719ac-597e-4777-a7eb-66a9172673a2
+
+
+
 
 ---
 
