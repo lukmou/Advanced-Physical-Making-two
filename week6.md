@@ -2,7 +2,7 @@
 
 ### Labs - Intro to TouchDesigner
 
-As suggested, James's tutorial is a gem.
+As suggested, James's tutorial is a gem. Even it's just the beginning, it's so much that we can do on it
 
 
 https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/c441139e-9a26-44db-82b0-065fb75ccfb8
@@ -18,7 +18,9 @@ https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/35
 
 ### Reading & Reflections
 
-fill in with your thoughts
+Speculative Everything; Dune & Raby - Fictional World
+
+I recall them from Speculative/Critical Design from my graphic design degree, got a tad excited. In this context, it was such an interesting example of Utopias and Dystopias. //They elaborate on Utopia first with 
 
 ---
 
