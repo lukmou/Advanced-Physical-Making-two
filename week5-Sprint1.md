@@ -36,12 +36,12 @@
 
 
 ## Reading
-Skateboarding; Chapter 10 - Skate and Destroy
+**Skateboarding; Chapter 10 - Skate and Destroy**
 
 The paper talks about skateboarding culture and its location, that inititally only exist in the urban area and that The City is the Hardware [as a ramp].Further on, the paper mentioned on some public location that has been utilised by skater such as university and national theatre. I find the way the paper talked about space interesting and easier to comprehend. The rest, I find that it romanticise skateboarding a lot.
 
 
-Interactive Art and Embodiment: Flesh Space
+**Interactive Art and Embodiment: Flesh Space**
 
 This is by far my favorite paper on space. As I have read few pieces on how practitioners see spaces, its still gives me a new perspective on how we perceive space and how it can be adapt into a conceptual part of my design work.
 
