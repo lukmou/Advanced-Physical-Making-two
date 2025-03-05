@@ -2,23 +2,20 @@
 
 ### Labs
 
-Summarize what you accomplished in the lab exercise this week. Include images
+MediaPipe trying out from Torin Blankensmith that James posted in Slack. It was very straightforward and useful! He also taught us how to store a component that we set up so it can be reuse in other projects. In this case, it was a clamping map for finger detection on MediaPipe when pinching.
+
+![IMG_6884](https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/bedbe681-a65f-4343-9aac-31c3dab3e582)
+
+
 
 ---
 
 ### Reading & Reflections
-
-fill in with your thoughts
-
----
-
-### Peer Support
-
-fill in with your own summary of what you discussed
+No reading this week as there was none on the moodle ahehehe. Feels like Xmas
 
 ---
 
 ### Project Development
 
-Include ideas you had this week for your first project 
+I've decided to go for the nature scene prompt! I know the outcome can't be projecting on a big space but the idea got me excited. I wanted to create a nature scene that is grand like Fjord or Alpine hill, Grand Canyon, and all those jazz that makes you feel small yet surrounded by a stunning nature. 
 
