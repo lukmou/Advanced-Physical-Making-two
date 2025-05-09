@@ -1,5 +1,7 @@
 # Week 11
 
+Exhibition reflection?
+
 ### Labs
 
 Summarize what you accomplished in the lab exercise this week. Include images
