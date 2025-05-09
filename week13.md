@@ -7,8 +7,8 @@ Summarize what you accomplished in the lab exercise this week. Include images
 ---
 
 ### Reading & Reflections
+**Narrative as Virtual Reality - Virtual Reality as Dream and as Technology** 
 
-fill in with your thoughts
 
 ---
 
