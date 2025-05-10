@@ -1,8 +1,8 @@
 # Week 12
 
-### Labs
+I was away for a whole week for [AIxDesign Festival](https://aixdesign.co) in Amsterdam. Volunteering for a technical assistant/support. Setting up artist's physical computing work...one of which is Mirko Febbo!!
+<img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/d8fe9894-160a-4e7b-90ca-e0affb085866" height = 500>
 
-Summarize what you accomplished in the lab exercise this week. Include images
 
 ---
 
@@ -10,11 +10,6 @@ Summarize what you accomplished in the lab exercise this week. Include images
 
 fill in with your thoughts
 
----
-
-### Peer Support
-
-fill in with your own summary of what you discussed
 
 ---
 
