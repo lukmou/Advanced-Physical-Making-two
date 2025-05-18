@@ -33,6 +33,15 @@ Therefore, I pitched my idea to my friend who is an artist and have the note as 
 
 <img width = "500" src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/6296a043-2512-4293-83d8-9dc76546095d">
 
-Heather sent me this Unreal Engine tutorial and it is one of the best ones so far, <here>
-https://www.youtube.com/watch?v=T1z3ycjv5Cc&list=PLoHLpVCC9RmN_oGUTo-OUH5oj2gHOdB-A>
+Heather sent me this Unreal Engine tutorial and it is one of the best ones so far, [here](https://www.youtube.com/watch?v=T1z3ycjv5Cc&list=PLoHLpVCC9RmN_oGUTo-OUH5oj2gHOdB-A)
+
+The tutorial introduced me to "level" and landsculpting which was super fun. Also, water simulation (plug-in) Its just so great that the scene can look so pretty in such a minimal effort...well, at least for now.
+
+<img width ="500" src ="https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/3fef5866-b7bc-4918-828b-cac47919638f">
+
+Fun bit is that, I got this notification in Unreal to tell me to reduce my quality of the scene as my framerate is giving up on life.
+
+<img width="500" src = https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/49d65fb3-2b5b-4fd5-b897-ab22408d32db>
+
+
 
