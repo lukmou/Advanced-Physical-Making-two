@@ -2,8 +2,14 @@
 
 ### Labs
 
-Unreal Engine [properly] first time and IT IS SO GOOOOOOOOOD. This was from Advait's tutorial. The interface is pretty straightforward  
+Unreal Engine [properly] first time and IT IS SO GOOOOOOOOOD. This was from Advait's tutorial. The interface is pretty straightforward 
+
 <img width="500" alt="Screenshot 2025-05-12 at 5 49 13 PM (2)" src="https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/cdb5db4e-7893-44b0-9bf9-389d137dc3b6">
+
+Class Exercise;
+
+<img width ="500" src =https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/27952624-717d-47f7-a862-e7fce8691ad1>
+
 
 ---
 
@@ -15,9 +21,18 @@ fill in with your thoughts
 
 ### Project Development
 
-Since my group want to focus on objects. For Heather, she was inspired by the idea of everyday objects and thinking of gathering a 3D scan of it into our Unreal scene. For me, it was more personal objects that triggered a certain memory such as a photograph. 
+Since my group want to focus on objects. For Heather, she was inspired by the idea of everyday objects and thinking of gathering a 3D scan of it into our Unreal scene. For me, it was more personal objects that triggered a certain memory such as a photograph as mentioned in previous week. 
 
-I was greatly inspired by 
+Now, I started to try to narrow down my focus. 
+
+Such that, 
+what aspect of memory to focus on? 
+Would my personal object makes sense to audience? 
+what kind of memory I want to portray in the scene?
+Therefore, I pitched my idea to my friend who is an artist and have the note as follows;
+
 <img width = "500" src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/6296a043-2512-4293-83d8-9dc76546095d">
 
+Heather sent me this Unreal Engine tutorial and it is one of the best ones so far, <here>
+https://www.youtube.com/watch?v=T1z3ycjv5Cc&list=PLoHLpVCC9RmN_oGUTo-OUH5oj2gHOdB-A>
 
