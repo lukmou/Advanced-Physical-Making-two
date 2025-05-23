@@ -2,7 +2,6 @@
 
 ### Labs
 
-Summarize what you accomplished in the lab exercise this week. Include images
 
 ---
 
@@ -25,12 +24,6 @@ Will occur if visual and movement are synchronized. Again, a summary from a jarg
 
 ---
 
-### Peer Support
-
-fill in with your own summary of what you discussed
-
----
 
 ### Project Development
 
-Include ideas you had this week for your first project 
