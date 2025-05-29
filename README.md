@@ -2,7 +2,7 @@
 
 This blog contains all documentation of my weekly work, Sprint projects, Mini-brief Presentation, Final project, and Portfolio Site on the Advanced Computational Creativity and Responsive Environments Unit.
 
-You can find my portfolio site here: LINK
+You can find my portfolio site here: https://lukmou.cargo.site
 
 Click the links below to read through. 
 
