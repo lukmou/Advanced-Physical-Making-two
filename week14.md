@@ -15,8 +15,15 @@ Class Exercise;
 
 ### Reading & Reflections
 
-fill in with your thoughts
+Both of the papers this week are somewhat already mentioned in class with the concept of Metaverse and Performing in (Virtual) spaces: Embodiment and being in virtual environments. I still rather prefer the explaination from the lectures
 
+
+**Interporable Metaverse**
+- Quite technical, not so much on the philosophy of it [as in class]
+
+**Performing in (Virtual) spaces: Embodiment and being in virtual environments**
+- Also been explained and explore in more organic way in class
+  
 ---
 
 ### Project Development
