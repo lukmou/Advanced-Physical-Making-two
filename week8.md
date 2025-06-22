@@ -21,9 +21,4 @@ https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/67
 
 Another Xmas week of no reading. 
 
----
-
-### Project Development
-
-Include ideas you had this week for your first project 
 
