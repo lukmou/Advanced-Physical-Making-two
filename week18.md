@@ -40,4 +40,6 @@ Here are feedbacks from the presentation, it makes me very happy to see that our
 
 ### Project's further Development
 
-As mentioned in the last slides that we are plannning to take this into VR, adding music, do this documentation [docu-ception, woohoo], at this stage, Heather managed to already adding text from chatGPT API via Deepseek 
+As mentioned in the last slides that we are plannning to take this into VR, adding music, do this documentation [docu-ception, woohoo], at this stage, Heather managed to already adding text from chatGPT API via Deepseek. This is an example of the words that the text is spitting out and its context-based to each objects too.
+![9acd7979-2e41-4a51-82fd-8a1990d478d9](https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/38a20dad-afb3-4c16-98e4-13bdacd687d4)
+
