@@ -1,6 +1,6 @@
 # Week 12
 
-I was away for a whole week for [AIxDesign Festival](https://aixdesign.co) in Amsterdam. Volunteering for a technical assistant/support. Setting up artist's physical computing work...one of which is Mirko Febbo!!
+I was away for a whole week for [AIxDesign Festival](https://aixdesign.co) in Amsterdam. Volunteering for a technical assistant/support. Setting up artist's physical computing work...one of which is **Mirko Febbo!!** Anyhow, this is my first volunteer work/networking within the relevant field and it was such a great experience. The social battery was quenched dry towards the end of every day that I was there, I wouldn't take that back regardless. It was a good learning curve.
 
 <img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/d8fe9894-160a-4e7b-90ca-e0affb085866" height = 500>
 <img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/e552f778-532f-45a6-8de5-96acaa38c096" height = 500>
