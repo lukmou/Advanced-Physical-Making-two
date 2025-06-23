@@ -2,7 +2,7 @@
 
 ### Demo Day!!
 
-It is PechaKucha time, I was on time [its a rare sight] Heather helped calling me to wake me up. Taking the team work to another level. To my surprise, the presentation is run and selected randomly. That was a bit nerve wracking. Here are our slides;
+It is PechaKucha time, I was on time [its a rare sight] Heather helped calling me to wake me up. Taking the team work to another level. To my surprise, the presentation is run and selected randomly. That was a bit nerve wracking. Here are our slides; I love them so much because it explain my dynamic with Heather very well.
 
 <img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/98a786b3-9c8f-4257-9981-14795f0c2075" width = 500>
 <img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/654519bf-e707-47ed-8846-a7995aa46ff3" width = 500>
@@ -14,6 +14,11 @@ It is PechaKucha time, I was on time [its a rare sight] Heather helped calling m
 <img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/289a59e3-4bc4-42c7-b1f9-b9143ca1a73b" width = 500>
 <img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/d1bd1b48-5f84-414c-9339-bc76db207bf6" width = 500>
 <img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/381de928-7d69-40bf-ac8d-840bbeb2fa4a" width = 500>
+
+
+Process we were going through and scenes slides
+
+
 <img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/0abff2c8-7fdc-4247-a187-9f6137daa23c" width = 500>
 <img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/69fced3e-87d4-49ff-af02-a3d7d5cce215" width = 500>
 <img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/0f3c9ac0-6aa5-45ec-9482-6f2438d1d178" width = 500>
@@ -22,6 +27,11 @@ It is PechaKucha time, I was on time [its a rare sight] Heather helped calling m
 <img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/4a8562dd-906e-4bca-afb4-e13243442dc5" width = 500>
 <img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/757ae236-2887-4f11-8fe0-acd2f24bbfdb" width = 500>
 <img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/52c0c1f0-db7a-4622-9d3d-f85984820671" width = 500>
+
+
+Solutions and Further Plan slides
+
+
 <img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/4af82b66-221c-4cbf-a803-5271a719e671" width = 500>
 <img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/e2193ce4-b32a-48f3-a908-135345645458" width = 500>
 
