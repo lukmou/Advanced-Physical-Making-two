@@ -17,7 +17,7 @@ This is me figuring out the particle "effect" while using TD on Mac.
 
 ### Peer Support
 
-I will use this space as my contribution to setting up "Refraction" I was not part of the team but my presence led me to painting a wall 
+I will use this space as my contribution to setting up "Refraction" I was not part of the team but my presence led me to painting a wall + ended up being an usher too for 30 mins on the day
 
 <img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/85ac80d6-91a2-4ff8-b90a-bdb9ce8f3b42" height = 500>
 
