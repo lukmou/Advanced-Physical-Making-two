@@ -1,25 +1,27 @@
 # Sprint 2 Documentation
 
-**Project Title -** 
+**Project Title - Big Nature, Small Screen** 
 ---
 
 ## Overview & Project Description
-As I am greatly inspired by a grand nature scene and how individual feels and interact around it. It is very healing, calming, sometimes overwhelming in the sense that we are not the main character in this world as the current world set us out to be. 
+As I am greatly inspired by a grand nature scene and how individual feels and interact around it. It is very healing, calming, sometimes overwhelming in the sense that we are not the main character in this world as the current world set us out to be. The name was meant to be straight forward.
 
-Given the medium to be TouchDesigner, I want to keep the interaction for this project simple so I use webcam 
+Given the medium to be TouchDesigner, I want to keep the interaction for this project simple so I use webcam. 
 
 
 ---
 ## Supplies & Materials
 - Software - TouchDesigner
-- 
+- Motion Sensor - Webcam
 
 
 ### Images:  
+![f4ec96d1-58ae-4555-8462-529f6f793323](https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/8bf640cd-2e52-4cc8-ad6f-fa12254ebbc8)
 
 ---
 
 ## Process
+It is mainly from a tutorial from 
 
 ---
 
@@ -27,9 +29,6 @@ Given the medium to be TouchDesigner, I want to keep the interaction for this pr
 
 ---
 
-## Final Images
-
----
 
 ## Link to TouchDesigner Files
 
