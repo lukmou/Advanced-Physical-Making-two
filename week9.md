@@ -2,23 +2,24 @@
 
 ### Labs
 
-Summarize what you accomplished in the lab exercise this week. Include images
+It was meant for revision, so I spent most time getting my TD work ready for the "Refraction" exhibition. 
 
----
+Testing my work at home with a webcam.
 
-### Reading & Reflections
+https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/fd09e877-2d28-4eea-8a7e-6f35d9f16c83
 
-fill in with your thoughts
+This is me figuring out the particle "effect" while using TD on Mac. 
+
+
+<img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/6e90f6ac-5fdc-4219-b445-8d3ac6bc2f43" height = 500>
 
 ---
 
 ### Peer Support
 
-fill in with your own summary of what you discussed
+I will use this space as my contribution to setting up "Refraction" I was not part of the team but my presence led me to painting a wall 
 
----
+<img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/85ac80d6-91a2-4ff8-b90a-bdb9ce8f3b42" height = 500>
 
-### Project Development
 
-Include ideas you had this week for your first project 
 
