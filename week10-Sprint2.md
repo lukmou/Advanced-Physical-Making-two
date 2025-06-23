@@ -21,11 +21,15 @@ Given the medium to be TouchDesigner, I want to keep the interaction for this pr
 ---
 
 ## Process
-It is mainly from a tutorial from 
+It is mainly from a tutorial from [Elektronaut](https://www.youtube.com/watch?v=dCWUiyBYeho&t=1377s) on Image Instancing. He combines two images then I tweak around the values to turn Switch and Cross TOP to adjust my desirable value. 
 
 ---
 
 ## Project Video 
+
+
+https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/ed33f2ea-c735-460a-ac84-ae3fc770106f
+
 
 ---
 
