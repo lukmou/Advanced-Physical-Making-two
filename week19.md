@@ -18,5 +18,7 @@ Test your project with at least 5 users. Document your observations. Create a re
 user testing. You do not need to make these revisions necessarily, but you must test and propose a revision plan.
 
 Choose 3 of your lab exercises over the past two terms that have most significantly contributed to the development of your project. Provide links to these.
+[Week3](https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/blob/main/week3.md) - Intro to Unity and realising how much it is not for me
+[Week4](https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/blob/main/week4.md) - Not the lab but reading on Designing Videogames For a More Mindful World that makes me see the the significance in my practice
 
 Include your Github documentation of Sprint 1 and Sprint 2 from last term.
