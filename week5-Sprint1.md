@@ -4,7 +4,7 @@
 ---
 
 ## Overview & Project Description
-As an obsessive knitter, I have about 3 boxes of leftover yarns at home. I love them all. Hence, I would like to create a playable experience of a POV of an individual being inside those yarn stash. Like an ant-eye-view. 
+As an obsessive knitter, I have about 3 boxes of leftover yarns at home. Different textutes, colourful, could be overwhelming with the quantity. I love them all. Hence, I would like to create a playable experience of a POV of an individual being inside those yarn stash. Like an ant-eye-view. 
 
 ---
 ## Supplies & Materials
