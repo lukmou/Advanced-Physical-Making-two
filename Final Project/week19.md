@@ -17,7 +17,7 @@ Level making on three of them, ie; the environment building. It was so much fun.
 
 ---
 
-### Project Images!
+### Project Images & Video
 <img width="500" alt="UE1" src="https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/d7e2765c-0554-48c5-8088-6713d492ce0b">
 <img width="500" alt="UE2" src="https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/2dfd3b3d-0bbd-4ba6-91e1-570b9e11266b">
 <img width="500" alt="UE3" src="https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/d8e61d89-e8b5-40cf-95d3-6408ead96a22">
@@ -27,7 +27,6 @@ Level making on three of them, ie; the environment building. It was so much fun.
 
 ---
 
-Link to a demo video: not more than 3 minutes. Show your project working and explain the concept with spoken or written narration.
 
 ### Github Links
 
@@ -35,17 +34,18 @@ Link to a demo video: not more than 3 minutes. Show your project working and exp
 
 ### [ChatGPT log](https://chatgpt.com/share/685db24a-8114-800f-ae13-435b85880b22) 
 ---
+### User Testing
+Besides Heather, most people got it right away with the simple intereaction and the project concept. It just that the WIP of adding the object collection needs to come to live.
 
-Test your project with at least 5 users. Document your observations. Create a revision plan (200 words) of changes you would consider based on 
-user testing. You do not need to make these revisions necessarily, but you must test and propose a revision plan.
-
+---
 ### 3 Labs
 
 [Week3](https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/blob/main/week3.md) - Intro to Unity and realising how much it is not for me
 
-[Week4](https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/blob/main/week4.md) - Not the lab but reading on Designing Videogames For a More Mindful World that makes me see the the significance in my practice
+[Week4](https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/blob/main/week4.md) - Not the lab but reading on Designing Videogames For a More Mindful World that makes me see the the significance in my practice. Such that, I do share the same cornerstone of expressing my experince through my work
 
-[Week13](https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/blob/main/week13.md)
+[Week13](https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/blob/main/week13.md) - 
+
 ---
 
 ### [Sprint 1](https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/blob/main/week5-Sprint1.md)
