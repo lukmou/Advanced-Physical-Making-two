@@ -1,6 +1,7 @@
 # Week 15
 
-### Labs
+### Project Development/ Labs - In Game AI
+If I were to be completely honest, I spend this week just to get
 
 
 ---
@@ -22,8 +23,4 @@ Will occur if visual and movement are synchronized. Again, a summary from a jarg
 3. Sense of Body Ownership
 
 
----
-
-
-### Project Development
 
