@@ -15,7 +15,7 @@ This is me figuring out the particle "effect" while using TD on Mac.
 
 ---
 
-### Peer Support
+### Peer Support - Supporting Peers
 
 I will use this space as my contribution to setting up "Refraction" I was not part of the team but my presence led me to painting a wall + ended up being an usher too for 30 mins on the day
 
