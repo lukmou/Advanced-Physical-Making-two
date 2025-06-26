@@ -21,9 +21,4 @@ Pearce did categorize the characteristics of game
 ### Peer Support
 The game presentation went well. People get the idea pretty fast
 
----
-
-### Project Development
-
-Include ideas you had this week for your first project 
 
