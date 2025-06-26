@@ -13,7 +13,15 @@ We got introduced to mini brief and for us to pair in group. I teamed up with Ca
 <img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/e83b0ae6-4431-42fb-a534-1ce60d2eafd2" width = 500>
 
 
-### Labs
+### Labs - Intro to Unity
+
+I follow mainly Advait's tutorial on cat spawining. Surprisingly, I am able to run Unity on my laptop with no problem [so far]
+<img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/49ad6fd2-1c3d-4984-b3cd-136997e00a30" width = 500>
+
+https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/8f37c6cc-d03d-4993-9ecf-8885efb21130
+
+
+
 
 We were asked to sketched our controller for the Sprint project. 
 I could not really think of the shape just yet. However, the reading last week gave me a bit of idea on the perception and role of the controller. Such that it gives the game the first impression to the player. 
