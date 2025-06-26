@@ -65,6 +65,10 @@ https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/71
 
 ### Project Development 2.0 - Episode: Rant on Unity 
 - Material/Texture: I know there's gazillion videos on YouTube that explains on how to export 3D scan objects into Unity with texture and material. I tried everything and it DOES NOT WORK. It was a big moment for me as I was planning to 3D scan my yarn stash one by one using PolyCam. Even Polycam posted a video on how to import it on-to Unity. However, I do not have a subscription and not planning to [paid enough for others] and Polycam's tutorial that works was exporting OBJ files directly in which only available with subscriptions. I tried religiously with opening Polycam glt file into Blender and tried to manually bake the texture. Yeah, still doesn't work when export to Unity for some ridiculous reason. It work in Unreal Engine right away.
+
+<img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/96ac3e61-3f98-4796-8b6c-0b6e545464af" height =350>
+<img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/c4e531b0-00e8-41a3-9fe4-5b5b783f9e26" height =350>
+
 - Needing a whole block of code to create one **interaction**? I don't get it
 - Interface is ugly
 - The Rigid Body mesh is not intuitive. So does when it comes to applying Physics
