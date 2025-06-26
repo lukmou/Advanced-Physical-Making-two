@@ -21,7 +21,7 @@ Given the medium to be TouchDesigner, I want to keep the interaction for this pr
 ---
 
 ## Process
-It is mainly from a tutorial from [Elektronaut](https://www.youtube.com/watch?v=dCWUiyBYeho&t=1377s) on Image Instancing. He combines two images then I tweak around the values to turn Switch and Cross TOP to adjust my desirable value. 
+It is mainly from a tutorial from [Elektronaut](https://www.youtube.com/watch?v=dCWUiyBYeho&t=1377s) on Image Instancing. He combines two images then I tweak around the values to turn Switch and Cross TOP to adjust my desirable value. Got some help from James too
 
 ---
 
@@ -41,4 +41,4 @@ https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/ed
 ---
 
 ## Reflection
-
+From the exhibition, as I mentioned in Week11 that this is my first time putting out an interactive piece on an exhibition space. I overlooked the intereaction aspect such that 
