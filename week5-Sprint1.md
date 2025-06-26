@@ -4,7 +4,9 @@
 ---
 
 ## Overview & Project Description
-As an obsessive knitter, I have about 3 boxes of leftover yarns at home. Different textutes, colourful, could be overwhelming with the quantity. I love them all. Hence, I would like to create a playable experience of a POV of an individual being inside those yarn stash. Like an ant-eye-view. 
+As an obsessive knitter, I have about 3 boxes of leftover yarns at home. Different textutes, colourful, could be overwhelming with the quantity. I love them all. Hence, I would like to create a playable experience of a POV of an individual being inside those yarn stash. Like an ant-eye-view.
+
+Controlling via novice controller that contains a detection on XYZ axis of space [BNO
 
 ---
 ## Supplies & Materials
@@ -21,15 +23,30 @@ As an obsessive knitter, I have about 3 boxes of leftover yarns at home. Differe
 
 ### Video & Images:  
 
-
+Play with controller
 https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/4ed68b38-55a9-4c37-90c7-6efa45d9b3fd
 
 
 ![IMG_0784](https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/70ab0015-be6b-4248-9486-9c084e09cb37)
 
+
+Play using mouse [click right and direction keys]
+
+https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/4c777708-48e1-4f3c-982c-6cedcf8ec430
+
+
 ---
 
 ## Process
+
+Most of the process are documented in [Week 3](https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/blob/main/week3.md) and [Week 4](https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/blob/main/week4.md) in this repository. Please kindly visit for the full details.
+
+It contains; 
+- Controller ideas/sketches (Cardboard)
+- Accelerometer testing
+- Serial to Unity
+- Approach to get around Unity and 3D scanning
+- Very honest opinion on Unity
 
 ---
 
@@ -37,7 +54,7 @@ https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/4e
 
 ---
 
-## Arduino Code
+## [Arduino Code](https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/blob/main/Gyro.ino)
 
 ## Link to Unity Files
 
