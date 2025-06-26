@@ -42,14 +42,4 @@ I try to define how the yarn movement will be first before deciding on the contr
 
 Macklin, Colleen and Sharp, John . Games, Design, and Play.
 
----
 
-### Peer Support
-
-fill in with your own summary of what you discussed
-
----
-
-### Project Development
-
-Include ideas you had this week for your first project 
