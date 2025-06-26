@@ -2,9 +2,16 @@
 
 We got introduced to Unreal Engine since last week. Including the walk trough on our final project brief.
 
-### Labs
+### Labs - Unreal Intro
+I started with Advait then sort of digging through YouTube. Towards the end, I gathered all the links into a [playlist](https://www.youtube.com/watch?v=opyV7rhKSFc&list=PL0ef0Y6YsqdEW3sh-8GcIXQ0r9XqV7Tat) I mainly trying out landscape sculpting this week. It is soooooo much fun. I love Unreal Engine
 
---Unreal tutorial
+<img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/db701d53-e435-4a7b-a1fd-eb247e2a261f" height = 450>
+<img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/ed452d9c-6196-44ab-bdc5-53aaf888c5a5" height = 450>
+<img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/b654bbe9-8e17-4eda-90bf-b03e7717e5a4" height = 450>
+
+https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/3fa2e32c-4251-4e60-b8ea-6e164173a831
+
+
 
 ---
 
