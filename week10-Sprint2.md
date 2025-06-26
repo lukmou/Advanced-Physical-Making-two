@@ -16,6 +16,7 @@ Given the medium to be TouchDesigner, I want to keep the interaction for this pr
 
 
 ### Images & Videos:  
+
 ![f4ec96d1-58ae-4555-8462-529f6f793323](https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/8bf640cd-2e52-4cc8-ad6f-fa12254ebbc8)
 
 https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/752134eb-9a17-413c-b70a-53d41eacd8a6
