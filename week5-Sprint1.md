@@ -1,12 +1,23 @@
 # Sprint 1 Documentation
 
-**Project Title -** 
+**Project Title - Yarnivore** 
 ---
 
 ## Overview & Project Description
+As an obsessive knitter, I have about 3 boxes of leftover yarns at home. I love them all. Hence, I would like to create a playable experience of a POV of an individual being inside those yarn stash. Like an ant-eye-view. 
 
 ---
 ## Supplies & Materials
+**Hardware**
+- Arduino Mega [Egeloo]
+- Accelerometer - BNO55
+- Jumping wires
+- Cardboards
+  
+**Software**
+- Arduino
+- Unity
+- VSCode
 
 ### Components Used:  
 
