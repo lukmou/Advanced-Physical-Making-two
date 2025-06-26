@@ -19,17 +19,17 @@ As an obsessive knitter, I have about 3 boxes of leftover yarns at home. Differe
 - Unity
 - VSCode
 
-### Components Used:  
+### Video & Images:  
 
-### Images:  
+
+https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/4ed68b38-55a9-4c37-90c7-6efa45d9b3fd
+
+
+![IMG_0784](https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/70ab0015-be6b-4248-9486-9c084e09cb37)
 
 ---
 
 ## Process
-
----
-
-## Video Demonstration
 
 ---
 
@@ -43,7 +43,6 @@ As an obsessive knitter, I have about 3 boxes of leftover yarns at home. Differe
 
 ---
 
-## Design Justification 
 
 
 ## Reading
