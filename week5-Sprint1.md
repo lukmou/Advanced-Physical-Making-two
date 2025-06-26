@@ -6,7 +6,7 @@
 ## Overview & Project Description
 As an obsessive knitter, I have about 3 boxes of leftover yarns at home. Different textutes, colourful, could be overwhelming with the quantity. I love them all. Hence, I would like to create a playable experience of a POV of an individual being inside those yarn stash. Like an ant-eye-view.
 
-Controlling via novice controller that contains a detection on XYZ axis of space [BNO
+Controlling via yarn-winder shaped novice controller that contains a detection on XYZ axis of space [BNO55] gliding through inside the yarn box! or the player can also interact using right mouse click to view-rotate and direction buttons to choose which direction to go.
 
 ---
 ## Supplies & Materials
@@ -22,12 +22,17 @@ Controlling via novice controller that contains a detection on XYZ axis of space
 - VSCode
 
 ### Video & Images:  
+<img width="500" alt="Screenshot 2025-06-26 at 7 03 57 PM" src="https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/d9f3b192-6474-4c6b-a349-a15c81d47c54">
+<img width="500" alt="Screenshot 2025-06-26 at 7 02 55 PM" src="https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/aa6fcf69-e5df-410e-a03d-3b5fdff6cc22">
+
+<img width="500" alt="Screenshot 2025-06-26 at 7 02 43 PM" src="https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/c95b6a56-945b-4e85-973b-f4b5a886f3c6">
+<img width="500" alt="Screenshot 2025-06-26 at 7 03 45 PM" src="https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/198ab653-e28d-46da-98ac-aca935dc1a2c">
+
 
 Play with controller
+
 https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/4ed68b38-55a9-4c37-90c7-6efa45d9b3fd
 
-
-![IMG_0784](https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/70ab0015-be6b-4248-9486-9c084e09cb37)
 
 
 Play using mouse [click right and direction keys]
@@ -48,15 +53,14 @@ It contains;
 - Approach to get around Unity and 3D scanning
 - Very honest opinion on Unity
 
----
-
-## Final Images
+![IMG_0784](https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/70ab0015-be6b-4248-9486-9c084e09cb37)
+![IMG_0782](https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/e6842618-9f3a-4e53-a2a9-9cf8a99da6d8)
 
 ---
 
 ## [Arduino Code](https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/blob/main/Gyro.ino)
 
-## Link to Unity Files
+## [Link to Unity Files](https://drive.google.com/file/d/16z_wQgE2cbvPoXrZIy8J99hexkz__zgO/view?usp=drive_link)
 
 ---
 
