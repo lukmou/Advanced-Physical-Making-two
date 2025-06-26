@@ -1,8 +1,15 @@
 # Week 4
 
-### Labs
+### Labs - Serial/to Unity
+It was a bit of a pain to connect BNO55 and get the value read as the pinout says to connect SDA and SCL to Analogue pins and it doesn't work. The solution is actually pretty simple, connect SDA and SCL directly onto Arduino pins!!
 
-//connect arduino to unity
+<img width="750" alt="Screenshot 2025-06-25 at 5 35 46 PM" src="https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/762e0b35-91c3-49b1-9dbb-a394a9c912ae">
+
+<img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/98f9ce07-c339-4d74-8135-313f28dd2e02" height = 500>
+<img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/c0b2674a-77e0-4722-8ebc-58c93898bb8b" height = 500>
+
+
+
 ---
 
 ### Reading & Reflections
@@ -31,21 +38,35 @@ Testing the accerelometer
 
 
 
-My idea for the controller would be resembling an antique yarn winder shape of a stick with a handler;
+- My idea for the controller would be resembling an antique yarn winder shape of a stick with a handler;
 
 <img height="400" alt="Screenshot 2025-02-12 at 5 08 03 PM" src="https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/f416a755-2fd6-42f5-b728-e94715f9686c">
 <img height="400" alt="Screenshot 2025-02-12 at 5 06 12 PM" src="https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/d25b062d-bf6a-4f1b-b753-98903769c890">
 
 
 
-Harvesting cardboard from my work, my cardboard has a pleasant Tfl experience.
+- Harvesting cardboard from my work, my cardboard has a pleasant Tfl experience.
 <img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/f10c89bb-4662-4a98-9a11-d317eee86406" width = 500>
 
 
-My cardboard prototype in which I'm very happy about- the center fits the sensor
+- My cardboard prototype in which I'm very happy about- the center fits the sensor
 
 <img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/0a45457b-770a-4b66-b797-f5593d989c66" height =350>
 <img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/090e6c8b-c02d-47b2-a7ae-35eaf64d9d1c" height =350>
 
+- Well, I have to take one leg out of my controller in order for the accelerometer to be able to fit in. Since I only need one side of the accelerometer, I just pierce the rest of the pins on the other side onto the cardboard.
+
+<img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/624aa4f7-a408-452f-af6c-30dcfce8bc4f" height =400>
+
+I mainly use this [tutorial](https://www.youtube.com/watch?v=rxa4N4z65pg&list=PL0ef0Y6YsqdGJAamby5C7CAz7OsMqyG3Y&index=4) to get the "gliding" movement as Advait only has the distance sensor option.
+
+https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/710ed2a3-a6ac-4eb8-b406-f39a48fe1fa5
 
 
+### Project Development 2.0 - Episode: Rant on Unity 
+- Material/Texture: I know there's gazillion videos on YouTube that explains on how to export 3D scan objects into Unity with texture and material. I tried everything and it DOES NOT WORK. It was a big moment for me as I was planning to 3D scan my yarn stash one by one using PolyCam. Even Polycam posted a video on how to import it on-to Unity. However, I do not have a subscription and not planning to [paid enough for others] and Polycam's tutorial that works was exporting OBJ files directly in which only available with subscriptions. I tried religiously with opening Polycam glt file into Blender and tried to manually bake the texture. Yeah, still doesn't work when export to Unity for some ridiculous reason. It work in Unreal Engine right away.
+- Needing a whole block of code to create one **interaction**? I don't get it
+- Interface is ugly
+- The Rigid Body mesh is not intuitive. So does when it comes to applying Physics
+
+  Thank you for reading ☺️ 
