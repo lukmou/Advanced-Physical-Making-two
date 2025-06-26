@@ -1,7 +1,16 @@
 # Week 2
 
-### Labs
+### Labs - Sketch an alt-controller 
+This is for Sprint1 which we got introduced. The idea was from yarn winder. 
 
+<img width="400" alt="Screenshot 2025-06-26 at 2 21 22 PM" src="https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/9528d5b6-db9f-41b2-849b-b5a31da51e68">
+
+
+<img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/52473ccb-a449-4c71-8ee2-b216b74fcb30" width = 500>
+
+---
+
+### Line-Game Presentation
 We present and play the game that we made "Line-Up"
 
 <img src = "https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/703a601a-9569-4c2d-9603-ea877ee7288b" width = 500>
