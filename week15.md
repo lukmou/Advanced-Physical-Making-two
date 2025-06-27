@@ -1,7 +1,15 @@
 # Week 15
 
 ### Project Development/ Labs - In Game AI
-If I were to be completely honest, I spend this week just to get
+If I were to be completely honest, I spend this week just to get going on my UE project. 
+There are some reference like [this](https://www.worldofleveldesign.com/categories/ue4/breakdown-landscapes-environments.php)
+
+![IMG_9845](https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/54302425-a72c-4122-86ce-e4faa42fe53d)
+
+
+https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/51c887de-efaa-4f04-9790-0f6a4dceef13
+
+
 
 
 ---
