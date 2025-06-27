@@ -28,7 +28,7 @@ Level making on three of them, ie; the environment building. It was so much fun.
 ---
 
 
-### Github Links
+### [File Link](https://mega.nz/folder/1FJzAJjb#3xtDyu1I3fYjeDu8ouRSCQ)
 
 ---
 
@@ -44,7 +44,7 @@ Besides Heather, most people got it right away with the simple intereaction and 
 
 [Week4](https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/blob/main/week4.md) - Not the lab but reading on Designing Videogames For a More Mindful World that makes me see the the significance in my practice. Such that, I do share the same cornerstone of expressing my experince through my work
 
-[Week13](https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/blob/main/week13.md) - 
+[Week13](https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/blob/main/week13.md) - Intro to Unreal Engine. Important because I made the whole final project around it.
 
 ---
 
