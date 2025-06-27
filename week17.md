@@ -1,23 +1,8 @@
 # Week 17
 
-### Labs
-
-Summarize what you accomplished in the lab exercise this week. Include images
-
----
-
-### Reading & Reflections
-
-fill in with your thoughts
-
----
-
-### Peer Support
-
-fill in with your own summary of what you discussed
-
----
-
 ### Project Development
 
-Include ideas you had this week for your first project 
+I got the level changing working
+
+https://git.arts.ac.uk/18034563/Responsive-Environments-Blog-2024/assets/1313/ba9a5394-3b3e-43f1-bebb-ec9f0f520fec
+
